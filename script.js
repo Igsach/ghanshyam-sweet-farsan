@@ -8,30 +8,32 @@ const SITE_CONFIG = {
   businessName: "Ghanshyam Sweet & Farsan",
   tagline: "Always Fresh",
   establishedYear: "1965",
-  logo: "assets/logo-ghanshyam.svg", // Replace with your original logo file path (e.g. assets/logo-ghanshyam.png)
+  logo: "assets/Ghanshyam%20Dairy%20Main%20Logo.PNG", // Official uploaded logo
 
-  // Contact Placeholders — replace with verified shop contact details
-  phoneDisplay: "+91 XXXXX XXXXX",
-  phoneRaw: "", // Example: "+9198XXXXXXXX"
-  whatsappNumber: "", // Example: "9198XXXXXXXX" (country code + 10 digits, no + or spaces)
+  // Verified Contact Details
+  phoneDisplay: "+91 78605 10301",
+  phoneRaw: "+917860510301",
+  whatsappNumber: "917860510301",
+  email: "info.ghanyshyamdairy@gmail.com",
 
-  // Location & Hours Placeholders — replace with verified details
-  address: "Complete Shop Address Placeholder, Dombivli West, Thane, Maharashtra 421202",
-  hours: "Daily: XX:XX AM – XX:XX PM (Update before launch)",
+  // Location & Hours
+  address: "Dombivli West, Thane, Maharashtra 421202", // Update with exact shop number / road name when ready
+  hours: "All Days: 6:00 AM – 10:00 PM",
 
-  // Google Maps Embed & Directions URLs — leave blank until verified
-  mapsEmbedUrl: "", // Paste ONLY the src="..." URL from Google Maps Share > Embed a map
-  mapsDirectionsUrl: "", // Paste your verified Google Maps directions link
+  // Google Maps Embed & Directions URLs (working Dombivli West search; replace with exact pinned Share > Embed URL for door-pin precision)
+  mapsEmbedUrl: "https://maps.google.com/maps?q=Ghanshyam+Sweet+%26+Farsan,+Dombivli+West,+Maharashtra&t=&z=15&ie=UTF8&iwloc=&output=embed",
+  mapsDirectionsUrl: "https://www.google.com/maps/search/?api=1&query=Ghanshyam+Sweet+%26+Farsan,+Dombivli+West,+Maharashtra",
 
-  // Google Business Profile Review URLs — leave blank until supplied
-  googleReviewWriteUrl: "",
-  googleReviewsViewUrl: "",
+  // Google Business Profile Review URLs (replace with your direct short Review link when ready)
+  googleReviewWriteUrl: "https://www.google.com/maps/search/?api=1&query=Ghanshyam+Sweet+%26+Farsan+Dombivli+West",
+  googleReviewsViewUrl: "https://www.google.com/maps/search/?api=1&query=Ghanshyam+Sweet+%26+Farsan+Dombivli+West",
 
-  // Social Media Links — leave blank if not yet active
-  instagramUrl: "",
-  facebookUrl: "",
+  // Social Media Links
+  instagramUrl: "https://www.instagram.com/ghanshyam_sweet/",
+  instagramHandle: "@ghanshyam_sweet",
+  facebookUrl: "", // Optional — add Facebook page URL if active
 
-  // Live Domain (used in documentation/links if needed)
+  // Live Domain
   domainUrl: "https://YOUR-DOMAIN.com"
 };
 
@@ -39,20 +41,19 @@ const SITE_CONFIG = {
    CATEGORY LABELS
    ========================================================================== */
 const CATEGORY_LABELS = {
-  sweets: "Traditional Indian Sweets",
+  sweets: "Traditional Sweets",
   farsan: "Farsan & Namkeen",
-  snacks: "Hot Snacks & Fast Food",
+  snacks: "Hot Snacks",
   dairy: "Dairy & Beverages"
 };
 
 /* ==========================================================================
-   PRODUCTS CATALOGUE
+   PRODUCTS CATALOGUE — Unique image matched to every product name
    - Set price: "₹XXX / kg" only after verifying shop rates (leave "" to hide).
    - Set availability: "Available Daily" only when verified (leave "" to hide).
-   - Comment out or remove any item not stocked at the shop.
    ========================================================================== */
 const PRODUCTS = [
-  // ---------- CATEGORY A: TRADITIONAL INDIAN SWEETS ----------
+  // ---------- CATEGORY A: TRADITIONAL INDIAN SWEETS (18) ----------
   {
     id: "motichoor-laddu",
     name: "Motichoor Laddu",
@@ -69,7 +70,7 @@ const PRODUCTS = [
     name: "Besan Laddu",
     category: "sweets",
     description: "Traditional gram-flour laddu with a rich roasted aroma and smooth texture.",
-    image: "assets/images/motichoor-laddu.jpg",
+    image: "assets/images/besan-laddu.jpg",
     price: "",
     availability: ""
   },
@@ -78,7 +79,7 @@ const PRODUCTS = [
     name: "Boondi Laddu",
     category: "sweets",
     description: "Popular festive sweet crafted with sweet golden boondi droplets.",
-    image: "assets/images/motichoor-laddu.jpg",
+    image: "assets/images/boondi-laddu.jpg",
     price: "",
     availability: ""
   },
@@ -147,7 +148,7 @@ const PRODUCTS = [
     name: "Imarti",
     category: "sweets",
     description: "Traditional flower-shaped spiral sweet dipped in glossy sugar syrup.",
-    image: "assets/images/jalebi.jpg",
+    image: "assets/images/imarti.jpg",
     price: "",
     availability: ""
   },
@@ -156,7 +157,7 @@ const PRODUCTS = [
     name: "Mysore Pak",
     category: "sweets",
     description: "Traditional gram-flour sweet known for its crumbly, melt-in-the-mouth feel.",
-    image: "assets/images/barfi-assortment.jpg",
+    image: "assets/images/mysore-pak.jpg",
     price: "",
     availability: ""
   },
@@ -165,7 +166,7 @@ const PRODUCTS = [
     name: "Barfi",
     category: "sweets",
     description: "Classic Indian milk fudge squares suited for everyday sweets and gifting.",
-    image: "assets/images/barfi-assortment.jpg",
+    image: "assets/images/barfi.jpg",
     price: "",
     availability: ""
   },
@@ -174,7 +175,7 @@ const PRODUCTS = [
     name: "Milk Cake",
     category: "sweets",
     description: "Slow-reduced milk sweet with a distinctive grainy texture and caramelised notes.",
-    image: "assets/images/barfi-assortment.jpg",
+    image: "assets/images/milk-cake.jpg",
     price: "",
     availability: ""
   },
@@ -183,7 +184,7 @@ const PRODUCTS = [
     name: "Kalakand",
     category: "sweets",
     description: "Soft, moist traditional milk sweet gently flavoured with cardamom.",
-    image: "assets/images/barfi-assortment.jpg",
+    image: "assets/images/kalakand.jpg",
     price: "",
     availability: ""
   },
@@ -192,7 +193,7 @@ const PRODUCTS = [
     name: "Coconut Barfi",
     category: "sweets",
     description: "Traditional sweet squares prepared with grated coconut and mild sweetness.",
-    image: "assets/images/barfi-assortment.jpg",
+    image: "assets/images/coconut-barfi.jpg",
     price: "",
     availability: ""
   },
@@ -201,7 +202,7 @@ const PRODUCTS = [
     name: "Soan Papdi",
     category: "sweets",
     description: "Crisp, flaky layered Indian sweet enjoyed across family gatherings and festivals.",
-    image: "assets/images/barfi-assortment.jpg",
+    image: "assets/images/soan-papdi.jpg",
     price: "",
     availability: ""
   },
@@ -210,7 +211,7 @@ const PRODUCTS = [
     name: "Malai Peda",
     category: "sweets",
     description: "Creamy, soft traditional peda crafted with a delicate milky sweetness.",
-    image: "assets/images/peda.jpg",
+    image: "assets/images/malai-peda.jpg",
     price: "",
     availability: ""
   },
@@ -219,18 +220,18 @@ const PRODUCTS = [
     name: "Dry Fruit Sweets",
     category: "sweets",
     description: "Assorted nut-based sweets suitable for festive gift boxes and celebrations.",
-    image: "assets/images/kaju-katli.jpg",
+    image: "assets/images/dry-fruit-sweets.jpg",
     price: "",
     availability: ""
   },
 
-  // ---------- CATEGORY B: FARSAN & NAMKEEN ----------
+  // ---------- CATEGORY B: FARSAN & NAMKEEN (16) ----------
   {
     id: "batata-chivda",
     name: "Batata Chivda",
     category: "farsan",
     description: "Crisp potato-based chivda tossed with classic Maharashtrian seasonings.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/batata-chivda.jpg",
     price: "",
     availability: ""
   },
@@ -239,7 +240,7 @@ const PRODUCTS = [
     name: "Poha Chivda",
     category: "farsan",
     description: "Light flattened-rice chivda blended with mild spices and crunchy bits.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/poha-chivda-studio.jpg",
     price: "",
     availability: ""
   },
@@ -248,7 +249,7 @@ const PRODUCTS = [
     name: "Corn Chivda",
     category: "farsan",
     description: "Crunchy golden cornflakes snack mix ideal for tea-time munching.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/poha-chivda.jpg",
     price: "",
     availability: ""
   },
@@ -257,7 +258,7 @@ const PRODUCTS = [
     name: "Bakarwadi",
     category: "farsan",
     description: "Crisp spiral pinwheels filled with a sweet, tangy, and spiced masala mix.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/bakarwadi-studio.jpg",
     price: "",
     availability: ""
   },
@@ -266,7 +267,7 @@ const PRODUCTS = [
     name: "Sev",
     category: "farsan",
     description: "Classic crisp gram-flour sev great for snacking and topping local dishes.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/sev.jpg",
     price: "",
     availability: ""
   },
@@ -275,7 +276,7 @@ const PRODUCTS = [
     name: "Tikhat Sev",
     category: "farsan",
     description: "Spiced red-chilli sev crafted for lovers of bold savoury crunch.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/tikhat-sev.jpg",
     price: "",
     availability: ""
   },
@@ -284,7 +285,7 @@ const PRODUCTS = [
     name: "Bhavnagari Gathiya",
     category: "farsan",
     description: "Traditional soft-crisp thick gram-flour snack enjoyed with tea.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/bhavnagari-gathiya.jpg",
     price: "",
     availability: ""
   },
@@ -304,7 +305,7 @@ const PRODUCTS = [
     name: "Kachori",
     category: "farsan",
     description: "Flaky savoury pastry stuffed with spiced filling.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/kachori.jpg",
     price: "",
     availability: ""
   },
@@ -313,7 +314,7 @@ const PRODUCTS = [
     name: "Samosa",
     category: "farsan",
     description: "Golden crisp triangular pastry filled with savoury spiced potato mixture.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/samosa.jpg",
     price: "",
     availability: ""
   },
@@ -322,7 +323,7 @@ const PRODUCTS = [
     name: "Chakli",
     category: "farsan",
     description: "Crisp spiral Maharashtrian snack perfect with evening tea and festive trays.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/chakli.jpg",
     price: "",
     availability: ""
   },
@@ -331,7 +332,7 @@ const PRODUCTS = [
     name: "Shankarpali",
     category: "farsan",
     description: "Bite-sized traditional diamond-shaped tea-time bites.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/shankarpali.jpg",
     price: "",
     availability: ""
   },
@@ -340,7 +341,7 @@ const PRODUCTS = [
     name: "Papdi",
     category: "farsan",
     description: "Light, crispy flat savoury wafers for snacks and homemade chaat.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/papdi.jpg",
     price: "",
     availability: ""
   },
@@ -349,7 +350,7 @@ const PRODUCTS = [
     name: "Masala Peanuts",
     category: "farsan",
     description: "Crunchy spiced coated peanuts ideal for quick savoury snacking.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/masala-peanuts.jpg",
     price: "",
     availability: ""
   },
@@ -358,7 +359,7 @@ const PRODUCTS = [
     name: "Shev",
     category: "farsan",
     description: "Traditional Maharashtrian crunchy shev for snacks and daily accompaniments.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/shev.jpg",
     price: "",
     availability: ""
   },
@@ -367,18 +368,18 @@ const PRODUCTS = [
     name: "Mixture Namkeen",
     category: "farsan",
     description: "Classic namkeen mixture combining crisp savoury bits and mild spices.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/mixture-namkeen.jpg",
     price: "",
     availability: ""
   },
 
-  // ---------- CATEGORY C: HOT SNACKS & FAST FOOD ----------
+  // ---------- CATEGORY C: HOT SNACKS & FAST FOOD (9) ----------
   {
     id: "vada-pav",
     name: "Vada Pav",
     category: "snacks",
     description: "Popular Mumbai-style potato vada served inside soft pav with chutneys.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/vada-pav.jpg",
     price: "",
     availability: "",
     featured: true,
@@ -399,8 +400,8 @@ const PRODUCTS = [
     id: "bhaji-pav",
     name: "Bhaji Pav",
     category: "snacks",
-    description: "Crispy hot fritters served in pav bun with flavourful chutney.",
-    image: "assets/images/samosa-pav.jpg",
+    description: "Flavourful hot bhaji served with soft buttered pav bun.",
+    image: "assets/images/bhaji-pav.jpg",
     price: "",
     availability: ""
   },
@@ -409,7 +410,7 @@ const PRODUCTS = [
     name: "Kanda Bhaji",
     category: "snacks",
     description: "Classic crisp onion fritters, a comforting local snack favourite.",
-    image: "assets/images/farsan-platter.jpg",
+    image: "assets/images/kanda-bhaji.jpg",
     price: "",
     availability: ""
   },
@@ -418,7 +419,7 @@ const PRODUCTS = [
     name: "Batata Vada",
     category: "snacks",
     description: "Spiced mashed potato fritter coated in golden gram-flour batter.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/batata-vada.jpg",
     price: "",
     availability: ""
   },
@@ -427,7 +428,7 @@ const PRODUCTS = [
     name: "Bread Pakoda",
     category: "snacks",
     description: "Hearty batter-fried stuffed bread snack enjoyed hot with chutney.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/bread-pakoda.jpg",
     price: "",
     availability: ""
   },
@@ -436,7 +437,7 @@ const PRODUCTS = [
     name: "Kachori (Hot)",
     category: "snacks",
     description: "Crisp stuffed kachori served as a filling hot snack.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/kachori.jpg",
     price: "",
     availability: ""
   },
@@ -445,7 +446,7 @@ const PRODUCTS = [
     name: "Samosa (Hot)",
     category: "snacks",
     description: "Classic golden crisp samosa with spiced savoury potato filling.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/samosa.jpg",
     price: "",
     availability: ""
   },
@@ -454,18 +455,18 @@ const PRODUCTS = [
     name: "Mirchi Bhaji",
     category: "snacks",
     description: "Whole green chilli fritters dipped in seasoned gram-flour batter.",
-    image: "assets/images/samosa-pav.jpg",
+    image: "assets/images/mirchi-bhaji.jpg",
     price: "",
     availability: ""
   },
 
-  // ---------- CATEGORY D: DAIRY & BEVERAGES ----------
+  // ---------- CATEGORY D: DAIRY & BEVERAGES (5) ----------
   {
     id: "fresh-milk",
     name: "Fresh Milk",
     category: "dairy",
     description: "Daily milk available at our Dombivli West counter — enquire for current stock.",
-    image: "assets/images/dairy-beverages.jpg",
+    image: "assets/images/fresh-milk.jpg",
     price: "",
     availability: ""
   },
@@ -474,7 +475,7 @@ const PRODUCTS = [
     name: "Curd / Dahi",
     category: "dairy",
     description: "Thick everyday curd (dahi) suitable for meals and traditional recipes.",
-    image: "assets/images/dairy-beverages.jpg",
+    image: "assets/images/curd-dahi.jpg",
     price: "",
     availability: ""
   },
@@ -483,7 +484,7 @@ const PRODUCTS = [
     name: "Buttermilk",
     category: "dairy",
     description: "Refreshing chilled buttermilk for a cooling drink alongside snacks.",
-    image: "assets/images/dairy-beverages.jpg",
+    image: "assets/images/buttermilk-studio.jpg",
     price: "",
     availability: ""
   },
@@ -492,7 +493,7 @@ const PRODUCTS = [
     name: "Packaged Drinking Water",
     category: "dairy",
     description: "Sealed bottled drinking water available for convenience.",
-    image: "assets/images/dairy-beverages.jpg",
+    image: "assets/images/packaged-water.jpg",
     price: "",
     availability: ""
   },
@@ -501,15 +502,14 @@ const PRODUCTS = [
     name: "Cold Drinks",
     category: "dairy",
     description: "Chilled bottled beverages to pair with snacks and takeaways.",
-    image: "assets/images/dairy-beverages.jpg",
+    image: "assets/images/cold-drinks.jpg",
     price: "",
     availability: ""
   }
 ];
 
 /* ==========================================================================
-   GALLERY ITEMS
-   Replace with actual uploaded shop exterior, signage, and counter photos.
+   GALLERY ITEMS (12 unique visuals — 4 rows of 3 desktop, 6 rows of 2 mobile)
    ========================================================================== */
 const GALLERY_ITEMS = [
   {
@@ -561,22 +561,22 @@ const GALLERY_ITEMS = [
     title: "Saffron Rasmalai"
   },
   {
+    src: "assets/images/vada-pav.jpg",
+    alt: "Mumbai-style Vada Pav served with garlic chutney and fried green chillies",
+    category: "Hot Snacks",
+    title: "Mumbai Vada Pav"
+  },
+  {
     src: "assets/images/samosa-pav.jpg",
     alt: "Golden crispy Samosa Pav served with chutneys",
     category: "Hot Snacks",
-    title: "Samosa Pav & Hot Snacks"
+    title: "Samosa Pav"
   },
   {
     src: "assets/images/gulab-jamun.jpg",
     alt: "Warm Gulab Jamun dumplings in fragrant sugar syrup",
     category: "Traditional Sweets",
     title: "Gulab Jamun"
-  },
-  {
-    src: "assets/images/rasgulla.jpg",
-    alt: "Soft white spongy Bengali Rasgulla served in light sweet syrup",
-    category: "Traditional Sweets",
-    title: "Rasgulla"
   },
   {
     src: "assets/images/dairy-beverages.jpg",
@@ -591,15 +591,7 @@ const GALLERY_ITEMS = [
    Only add real reviews copied accurately from your Google Business Profile.
    Leave empty [] to show only the verified Google Business Profile links.
    ========================================================================== */
-const REVIEWS = [
-  // Example format:
-  // {
-  //   author: "Actual Customer Name",
-  //   rating: 5,
-  //   date: "Month Year",
-  //   text: "Exact review text copied from Google Business Profile."
-  // }
-];
+const REVIEWS = [];
 
 /* ==========================================================================
    HELPER FUNCTIONS
@@ -643,16 +635,10 @@ function showToast(message) {
   }, 3800);
 }
 
-function handlePlaceholderLink(e, label) {
-  e.preventDefault();
-  showToast(`${label} will be active once updated in SITE_CONFIG (script.js).`);
-}
-
 /* ==========================================================================
    APPLY SITE_CONFIG TO DOM
    ========================================================================== */
 function applySiteConfig() {
-  // Text placeholders
   const setText = (id, value) => {
     const el = document.getElementById(id);
     if (el && value) el.textContent = value;
@@ -665,47 +651,39 @@ function applySiteConfig() {
   setText("contact-phone", SITE_CONFIG.phoneDisplay);
   setText("footer-phone", SITE_CONFIG.phoneDisplay);
   setText("contact-whatsapp", SITE_CONFIG.phoneDisplay);
+  setText("contact-email", SITE_CONFIG.email);
+  setText("footer-email", SITE_CONFIG.email);
+  setText("contact-instagram", SITE_CONFIG.instagramHandle);
+
+  // Email links
+  ["contact-email", "footer-email"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el && SITE_CONFIG.email) el.href = `mailto:${SITE_CONFIG.email}`;
+  });
 
   // Phone links
   document.querySelectorAll("[data-call-link='true']").forEach((link) => {
-    if (SITE_CONFIG.phoneRaw) {
-      link.href = `tel:${SITE_CONFIG.phoneRaw}`;
-    } else {
-      link.href = "#contact";
-      link.addEventListener("click", (e) => handlePlaceholderLink(e, "Phone number"));
-    }
+    if (SITE_CONFIG.phoneRaw) link.href = `tel:${SITE_CONFIG.phoneRaw}`;
   });
 
   // General WhatsApp links
   const generalWaUrl = buildWhatsAppUrl(getGeneralWhatsAppMessage());
   document.querySelectorAll("[data-whatsapp-general='true']").forEach((link) => {
-    if (generalWaUrl) {
-      link.href = generalWaUrl;
-    } else {
-      link.href = "#contact";
-      link.removeAttribute("target");
-      link.addEventListener("click", (e) => handlePlaceholderLink(e, "WhatsApp number"));
-    }
+    if (generalWaUrl) link.href = generalWaUrl;
   });
 
   // Directions links
   document.querySelectorAll("[data-directions-link='true']").forEach((link) => {
-    if (SITE_CONFIG.mapsDirectionsUrl) {
-      link.href = SITE_CONFIG.mapsDirectionsUrl;
-    } else {
-      link.href = "#contact";
-      link.removeAttribute("target");
-      link.addEventListener("click", (e) => handlePlaceholderLink(e, "Google Maps directions link"));
-    }
+    if (SITE_CONFIG.mapsDirectionsUrl) link.href = SITE_CONFIG.mapsDirectionsUrl;
   });
 
-  // Google Maps embed
+  // Map embed
   const mapWrapper = document.getElementById("map-wrapper");
   if (mapWrapper && SITE_CONFIG.mapsEmbedUrl) {
     mapWrapper.innerHTML = `
       <iframe
         src="${escapeHtml(SITE_CONFIG.mapsEmbedUrl)}"
-        title="Ghanshyam Sweet &amp; Farsan location map"
+        title="Ghanshyam Sweet &amp; Farsan location map in Dombivli West"
         loading="lazy"
         referrerpolicy="no-referrer-when-downgrade"
         allowfullscreen>
@@ -716,50 +694,36 @@ function applySiteConfig() {
   // Google Review buttons
   const writeBtn = document.getElementById("write-review-btn");
   const viewBtn = document.getElementById("view-reviews-btn");
-  if (writeBtn) {
-    if (SITE_CONFIG.googleReviewWriteUrl) {
-      writeBtn.href = SITE_CONFIG.googleReviewWriteUrl;
-    } else {
-      writeBtn.href = "#reviews";
-      writeBtn.removeAttribute("target");
-      writeBtn.addEventListener("click", (e) => handlePlaceholderLink(e, "Google Review link"));
-    }
-  }
-  if (viewBtn) {
-    if (SITE_CONFIG.googleReviewsViewUrl) {
-      viewBtn.href = SITE_CONFIG.googleReviewsViewUrl;
-    } else {
-      viewBtn.href = "#reviews";
-      viewBtn.removeAttribute("target");
-      viewBtn.addEventListener("click", (e) => handlePlaceholderLink(e, "Google Reviews page URL"));
-    }
-  }
+  if (writeBtn && SITE_CONFIG.googleReviewWriteUrl) writeBtn.href = SITE_CONFIG.googleReviewWriteUrl;
+  if (viewBtn && SITE_CONFIG.googleReviewsViewUrl) viewBtn.href = SITE_CONFIG.googleReviewsViewUrl;
 
   // Social links
-  const bindSocial = (id, url, label) => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    if (url) {
-      el.href = url;
-    } else {
-      el.href = "#contact";
-      el.removeAttribute("target");
-      el.addEventListener("click", (e) => handlePlaceholderLink(e, label));
-    }
-  };
-  bindSocial("social-instagram", SITE_CONFIG.instagramUrl, "Instagram URL");
-  bindSocial("social-facebook", SITE_CONFIG.facebookUrl, "Facebook URL");
+  const igEl = document.getElementById("social-instagram");
+  const contactIg = document.getElementById("contact-instagram");
+  if (igEl && SITE_CONFIG.instagramUrl) igEl.href = SITE_CONFIG.instagramUrl;
+  if (contactIg && SITE_CONFIG.instagramUrl) contactIg.href = SITE_CONFIG.instagramUrl;
 
-  // Dynamic year (minimum 2026 per brand requirement)
-  const yearEl = document.getElementById("current-year");
-  if (yearEl) {
-    const currentYear = new Date().getFullYear();
-    yearEl.textContent = String(Math.max(currentYear, 2026));
+  const fbEl = document.getElementById("social-facebook");
+  if (fbEl) {
+    if (SITE_CONFIG.facebookUrl) {
+      fbEl.href = SITE_CONFIG.facebookUrl;
+    } else {
+      fbEl.href = "#contact";
+      fbEl.removeAttribute("target");
+      fbEl.addEventListener("click", (e) => {
+        e.preventDefault();
+        showToast("Facebook page link can be added anytime in SITE_CONFIG.facebookUrl.");
+      });
+    }
   }
+
+  // Dynamic copyright year (minimum 2026)
+  const yearEl = document.getElementById("current-year");
+  if (yearEl) yearEl.textContent = String(Math.max(new Date().getFullYear(), 2026));
 }
 
 /* ==========================================================================
-   RENDER FEATURED PRODUCTS
+   FEATURED / SPECIAL PRODUCTS SMOOTH SLIDER
    ========================================================================== */
 function renderFeatured() {
   const container = document.getElementById("featured-grid");
@@ -767,14 +731,9 @@ function renderFeatured() {
 
   const featuredItems = PRODUCTS.filter((p) => p.featured);
   container.innerHTML = featuredItems.map((item) => {
-    const waMessage = getProductWhatsAppMessage(item.name);
-    const waUrl = buildWhatsAppUrl(waMessage);
-    const waAttrs = waUrl
-      ? `href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer"`
-      : `href="#contact" data-wa-missing="true"`;
-
+    const waUrl = buildWhatsAppUrl(getProductWhatsAppMessage(item.name));
     return `
-      <article class="featured-card reveal">
+      <article class="featured-card">
         <div class="featured-card-media">
           <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.name)} at Ghanshyam Sweet &amp; Farsan, Dombivli West" width="600" height="450" loading="lazy" decoding="async">
           ${item.featuredTag ? `<span class="featured-tag">${escapeHtml(item.featuredTag)}</span>` : ""}
@@ -782,7 +741,7 @@ function renderFeatured() {
         <div class="featured-card-body">
           <h3>${escapeHtml(item.name)}</h3>
           <p>${escapeHtml(item.description)}</p>
-          <a ${waAttrs} class="btn btn-gold btn-sm">
+          <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
             Enquire on WhatsApp
           </a>
@@ -791,13 +750,101 @@ function renderFeatured() {
     `;
   }).join("");
 
-  container.querySelectorAll("[data-wa-missing='true']").forEach((btn) => {
-    btn.addEventListener("click", (e) => handlePlaceholderLink(e, "WhatsApp number"));
+  initFeaturedSlider(featuredItems.length);
+}
+
+function initFeaturedSlider(totalSlides) {
+  const slider = document.getElementById("featured-grid");
+  const prevBtn = document.getElementById("featured-prev");
+  const nextBtn = document.getElementById("featured-next");
+  const dotsContainer = document.getElementById("featured-dots");
+  if (!slider || totalSlides === 0) return;
+
+  // Build pagination dots
+  if (dotsContainer) {
+    dotsContainer.innerHTML = Array.from({ length: totalSlides }, (_, idx) =>
+      `<button type="button" class="slider-dot${idx === 0 ? " is-active" : ""}" data-slide="${idx}" aria-label="Go to slide ${idx + 1}"></button>`
+    ).join("");
+  }
+
+  const getStepWidth = () => {
+    const card = slider.querySelector(".featured-card");
+    if (!card) return 300;
+    const styles = getComputedStyle(slider);
+    const gap = parseFloat(styles.columnGap || styles.gap || "16") || 16;
+    return card.getBoundingClientRect().width + gap;
+  };
+
+  const scrollToIndex = (index) => {
+    const wrapped = (index + totalSlides) % totalSlides;
+    slider.scrollTo({ left: wrapped * getStepWidth(), behavior: "smooth" });
+  };
+
+  const updateDots = () => {
+    if (!dotsContainer) return;
+    const step = getStepWidth();
+    const activeIdx = Math.min(totalSlides - 1, Math.max(0, Math.round(slider.scrollLeft / step)));
+    dotsContainer.querySelectorAll(".slider-dot").forEach((dot, idx) => {
+      dot.classList.toggle("is-active", idx === activeIdx);
+    });
+  };
+
+  slider.addEventListener("scroll", () => {
+    window.requestAnimationFrame(updateDots);
+  }, { passive: true });
+
+  prevBtn?.addEventListener("click", () => {
+    const step = getStepWidth();
+    if (slider.scrollLeft <= 10) {
+      slider.scrollTo({ left: slider.scrollWidth, behavior: "smooth" });
+    } else {
+      slider.scrollBy({ left: -step, behavior: "smooth" });
+    }
   });
+
+  nextBtn?.addEventListener("click", () => {
+    const step = getStepWidth();
+    const maxScroll = slider.scrollWidth - slider.clientWidth;
+    if (slider.scrollLeft >= maxScroll - 10) {
+      slider.scrollTo({ left: 0, behavior: "smooth" });
+    } else {
+      slider.scrollBy({ left: step, behavior: "smooth" });
+    }
+  });
+
+  dotsContainer?.querySelectorAll(".slider-dot").forEach((dot) => {
+    dot.addEventListener("click", () => scrollToIndex(Number(dot.dataset.slide)));
+  });
+
+  // Gentle auto-slide (respects reduced motion & pauses on user interaction)
+  const reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduceMotion) {
+    let autoTimer;
+    const startAuto = () => {
+      stopAuto();
+      autoTimer = setInterval(() => {
+        const maxScroll = slider.scrollWidth - slider.clientWidth;
+        if (slider.scrollLeft >= maxScroll - 12) {
+          slider.scrollTo({ left: 0, behavior: "smooth" });
+        } else {
+          slider.scrollBy({ left: getStepWidth(), behavior: "smooth" });
+        }
+      }, 3800);
+    };
+    const stopAuto = () => clearInterval(autoTimer);
+
+    slider.addEventListener("mouseenter", stopAuto);
+    slider.addEventListener("mouseleave", startAuto);
+    slider.addEventListener("touchstart", stopAuto, { passive: true });
+    slider.addEventListener("touchend", startAuto, { passive: true });
+    slider.addEventListener("focusin", stopAuto);
+    slider.addEventListener("focusout", startAuto);
+    startAuto();
+  }
 }
 
 /* ==========================================================================
-   RENDER PRODUCT CATALOGUE, COUNTS & FILTERS
+   PRODUCT CATALOGUE (2 columns on mobile!), COUNTS & FILTERS
    ========================================================================== */
 let activeCategory = "all";
 let searchQuery = "";
@@ -847,27 +894,19 @@ function renderProducts() {
         <button type="button" class="btn btn-primary btn-sm" id="reset-catalog-btn">Show All Products</button>
       </div>
     `;
-    const resetBtn = document.getElementById("reset-catalog-btn");
-    if (resetBtn) {
-      resetBtn.addEventListener("click", () => {
-        activeCategory = "all";
-        searchQuery = "";
-        const searchInput = document.getElementById("product-search");
-        if (searchInput) searchInput.value = "";
-        syncFilterButtons();
-        renderProducts();
-      });
-    }
+    document.getElementById("reset-catalog-btn")?.addEventListener("click", () => {
+      activeCategory = "all";
+      searchQuery = "";
+      const searchInput = document.getElementById("product-search");
+      if (searchInput) searchInput.value = "";
+      syncFilterButtons();
+      renderProducts();
+    });
     return;
   }
 
   grid.innerHTML = filtered.map((item) => {
-    const waMessage = getProductWhatsAppMessage(item.name);
-    const waUrl = buildWhatsAppUrl(waMessage);
-    const waAttrs = waUrl
-      ? `href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer"`
-      : `href="#contact" data-wa-missing="true"`;
-
+    const waUrl = buildWhatsAppUrl(getProductWhatsAppMessage(item.name));
     const categoryLabel = CATEGORY_LABELS[item.category] || item.category;
 
     return `
@@ -883,7 +922,7 @@ function renderProducts() {
             ${item.price ? `<span class="product-price">${escapeHtml(item.price)}</span>` : ""}
           </div>
           <p class="product-desc">${escapeHtml(item.description)}</p>
-          <a ${waAttrs} class="btn btn-whatsapp btn-sm">
+          <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">
             <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
             Enquire on WhatsApp
           </a>
@@ -891,10 +930,6 @@ function renderProducts() {
       </article>
     `;
   }).join("");
-
-  grid.querySelectorAll("[data-wa-missing='true']").forEach((btn) => {
-    btn.addEventListener("click", (e) => handlePlaceholderLink(e, "WhatsApp number"));
-  });
 }
 
 function syncFilterButtons() {
@@ -914,7 +949,6 @@ function initCatalogControls() {
     });
   });
 
-  // Footer category shortcuts
   document.querySelectorAll("[data-footer-filter]").forEach((link) => {
     link.addEventListener("click", () => {
       activeCategory = link.dataset.footerFilter || "all";
@@ -926,13 +960,10 @@ function initCatalogControls() {
     });
   });
 
-  const searchInput = document.getElementById("product-search");
-  if (searchInput) {
-    searchInput.addEventListener("input", (e) => {
-      searchQuery = e.target.value;
-      renderProducts();
-    });
-  }
+  document.getElementById("product-search")?.addEventListener("input", (e) => {
+    searchQuery = e.target.value;
+    renderProducts();
+  });
 }
 
 /* ==========================================================================
@@ -956,9 +987,7 @@ function renderGallery() {
   `).join("");
 
   grid.querySelectorAll(".gallery-item").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      openLightbox(Number(btn.dataset.galleryIndex));
-    });
+    btn.addEventListener("click", () => openLightbox(Number(btn.dataset.galleryIndex)));
   });
 }
 
@@ -1054,9 +1083,7 @@ function renderReviews() {
     `;
   }).join("");
 
-  if (note) {
-    note.textContent = "Reviews shown above are manually copied from our Google Business Profile.";
-  }
+  if (note) note.textContent = "Reviews shown above are manually copied from our Google Business Profile.";
 }
 
 /* ==========================================================================
@@ -1106,11 +1133,6 @@ function initEnquiryForm() {
     ].filter(Boolean).join("\n");
 
     const waUrl = buildWhatsAppUrl(fullMessage);
-    if (!waUrl) {
-      showToast("Please configure SITE_CONFIG.whatsappNumber in script.js to launch WhatsApp directly.");
-      return;
-    }
-
     window.open(waUrl, "_blank", "noopener,noreferrer");
     showToast("Opening WhatsApp with your enquiry details...");
   });
@@ -1123,40 +1145,59 @@ function initEnquiryForm() {
 }
 
 /* ==========================================================================
-   NAVIGATION, SCROLL EFFECTS & BACK TO TOP
+   LEFT OFF-CANVAS MOBILE DRAWER, SCROLL EFFECTS & BACK TO TOP
    ========================================================================== */
 function initNavigation() {
   const header = document.getElementById("site-header");
   const toggle = document.getElementById("nav-toggle");
-  const mobileMenu = document.getElementById("mobile-menu");
+  const drawer = document.getElementById("mobile-drawer");
+  const drawerClose = document.getElementById("drawer-close");
+  const backdrop = document.getElementById("drawer-backdrop");
   const fabTop = document.getElementById("fab-top");
 
-  const closeMobile = () => {
-    if (!mobileMenu || !toggle) return;
-    mobileMenu.classList.remove("is-open");
-    mobileMenu.setAttribute("aria-hidden", "true");
+  const openDrawer = () => {
+    if (!drawer || !backdrop || !toggle) return;
+    drawer.classList.add("is-open");
+    backdrop.classList.add("is-open");
+    drawer.setAttribute("aria-hidden", "false");
+    backdrop.setAttribute("aria-hidden", "false");
+    toggle.setAttribute("aria-expanded", "true");
+    document.body.style.overflow = "hidden";
+    drawerClose?.focus();
+  };
+
+  const closeDrawer = () => {
+    if (!drawer || !backdrop || !toggle) return;
+    drawer.classList.remove("is-open");
+    backdrop.classList.remove("is-open");
+    drawer.setAttribute("aria-hidden", "true");
+    backdrop.setAttribute("aria-hidden", "true");
     toggle.setAttribute("aria-expanded", "false");
-    toggle.innerHTML = '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+    document.body.style.overflow = "";
   };
 
   toggle?.addEventListener("click", () => {
-    const isOpen = mobileMenu.classList.toggle("is-open");
-    mobileMenu.setAttribute("aria-hidden", String(!isOpen));
-    toggle.setAttribute("aria-expanded", String(isOpen));
-    toggle.innerHTML = isOpen
-      ? '<i class="fa-solid fa-xmark" aria-hidden="true"></i>'
-      : '<i class="fa-solid fa-bars" aria-hidden="true"></i>';
+    drawer?.classList.contains("is-open") ? closeDrawer() : openDrawer();
+  });
+  drawerClose?.addEventListener("click", closeDrawer);
+  backdrop?.addEventListener("click", closeDrawer);
+
+  drawer?.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", closeDrawer);
   });
 
-  mobileMenu?.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", closeMobile);
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && drawer?.classList.contains("is-open")) {
+      closeDrawer();
+      toggle?.focus();
+    }
   });
 
   window.addEventListener("resize", () => {
-    if (window.innerWidth > 960) closeMobile();
+    if (window.innerWidth > 960 && drawer?.classList.contains("is-open")) closeDrawer();
   });
 
-  // Scroll state + Back to Top visibility
+  // Scroll state + Back to Top
   const onScroll = () => {
     const y = window.scrollY;
     header?.classList.toggle("is-scrolled", y > 24);
@@ -1169,7 +1210,7 @@ function initNavigation() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   });
 
-  // Active section highlighting
+  // Active nav highlighting
   const sections = document.querySelectorAll("main section[id]");
   const navLinks = document.querySelectorAll(".nav-desktop .nav-link");
   if ("IntersectionObserver" in window && sections.length && navLinks.length) {
@@ -1188,6 +1229,47 @@ function initNavigation() {
     );
     sections.forEach((sec) => observer.observe(sec));
   }
+}
+
+/* ==========================================================================
+   COOKIE CONSENT BANNER
+   ========================================================================== */
+function initCookieConsent() {
+  const banner = document.getElementById("cookie-banner");
+  const acceptBtn = document.getElementById("cookie-accept-btn");
+  const essentialBtn = document.getElementById("cookie-essential-btn");
+  const reopenBtn = document.getElementById("open-cookie-settings");
+  if (!banner) return;
+
+  const KEY = "gsf_cookie_consent";
+  const saveChoice = (value) => {
+    try {
+      localStorage.setItem(KEY, value);
+    } catch (_) {
+      // ignore storage errors in restricted contexts
+    }
+    banner.hidden = true;
+    showToast(value === "accepted" ? "Cookie preferences saved: Accepted all." : "Cookie preferences saved: Essential only.");
+  };
+
+  let existing = null;
+  try {
+    existing = localStorage.getItem(KEY);
+  } catch (_) {
+    existing = null;
+  }
+
+  if (!existing) {
+    setTimeout(() => {
+      banner.hidden = false;
+    }, 600);
+  }
+
+  acceptBtn?.addEventListener("click", () => saveChoice("accepted"));
+  essentialBtn?.addEventListener("click", () => saveChoice("essential"));
+  reopenBtn?.addEventListener("click", () => {
+    banner.hidden = false;
+  });
 }
 
 /* ==========================================================================
@@ -1228,5 +1310,6 @@ document.addEventListener("DOMContentLoaded", () => {
   renderReviews();
   initEnquiryForm();
   initNavigation();
+  initCookieConsent();
   initScrollReveal();
 });

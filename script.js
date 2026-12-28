@@ -14,7 +14,7 @@ const SITE_CONFIG = {
   phoneDisplay: "+91 78605 10301",
   phoneRaw: "+917860510301",
   whatsappNumber: "917860510301",
-  email: "info.ghanyshyamdairy@gmail.com",
+  email: "info.ghanshyamdairy@gmail.com",
 
   // Location & Hours
   address: "Dombivli West, Thane, Maharashtra 421202", // Update with exact shop number / road name when ready
